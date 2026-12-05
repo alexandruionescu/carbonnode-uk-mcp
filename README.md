@@ -5,11 +5,12 @@ Official public documentation, client configuration snippets, and `server.json` 
 > **What is Carbon Node UK?**
 > Carbon Node Ltd (England & Wales No. `17191728`) provides a deterministic, 100% UK-hosted (Microsoft Azure `UK South` & `UK West`) greenhouse gas calculation engine backed by official **UK Government DESNZ/DEFRA Conversion Factors (2020–2026)** and **UK SIC 2007** spend multipliers.
 >
-> - **MCP Endpoint (Streamable HTTP):** `https://carbonnode.co.uk/mcp`
+> - **MCP Endpoint (API Key — Streamable HTTP):** `https://carbonnode.co.uk/mcp`
+> - **MCP OAuth 2.1 Endpoint (Claude Connectors / ChatGPT / Copilot Studio):** `https://carbonnode.co.uk/mcp/oauth` *(RFC 9728 + RFC 8414 + RFC 7591 DCR + PKCE S256)*
 > - **Documentation & Examples:** https://carbonnode.co.uk/Mcp-Server
 > - **Traceable Factor Catalog:** https://carbonnode.co.uk/Catalog
 > - **Free Manual Web GHG Calculator:** https://carbonnode.co.uk/Calculator
-> - **API Keys & Plans:** https://carbonnode.co.uk/Subscription/Plans *(Remote MCP requires an active **Pro £79/mo** or **Enterprise** subscription key)*
+> - **API Keys & Plans:** https://carbonnode.co.uk/Subscription/Plans *(Remote MCP requires an active **Pro £99/mo** or **Enterprise** subscription)*
 
 ---
 
