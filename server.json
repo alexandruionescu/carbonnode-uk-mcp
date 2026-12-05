@@ -3,8 +3,12 @@
   "name": "uk.co.carbonnode/carbonnode-uk",
   "title": "Carbon Node UK — GHG & DESNZ Carbon Accounting",
   "description": "UK DESNZ 2020-2026, UK SIC 2007 & 5-section SECR/PPN 06/21 GHG reporting MCP server.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "websiteUrl": "https://carbonnode.co.uk/Mcp-Server",
+  "repository": {
+    "url": "https://github.com/alexandruionescu/carbonnode-uk-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://carbonnode.co.uk/images/carbonnode-logo.svg",
