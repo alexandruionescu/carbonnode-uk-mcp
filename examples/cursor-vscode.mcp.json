@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "carbonnode-uk": {
+      "type": "http",
+      "url": "https://carbonnode.co.uk/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_CARBONNODE_API_KEY"
+      }
+    }
+  }
+}

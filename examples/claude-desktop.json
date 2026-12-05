@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "carbonnode-uk": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://carbonnode.co.uk/mcp",
+        "--header",
+        "Authorization:Bearer YOUR_CARBONNODE_API_KEY"
+      ]
+    }
+  }
+}
